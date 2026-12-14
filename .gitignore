@@ -4,3 +4,4 @@
 /hugo-site/default-post-template.md
 /hugo-site/*.sh
 /hugo-site/*.zsh
+/hugo-site/.hugo_build.lock
